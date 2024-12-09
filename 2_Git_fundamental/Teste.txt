@@ -1,2 +1,3 @@
 Teste repositório Git 1
 - Adicionado mais um texto para teste de alteração de arquivos no GitHub
+- Adicionado mais um informação para teste de clonagem.
